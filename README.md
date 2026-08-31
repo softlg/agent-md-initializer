@@ -1,5 +1,7 @@
 # agent-md-initializer
 
+[简体中文](README.zh-CN.md)
+
 Evidence-based initialization for repository agent instructions.
 
 `agent-md-initializer` helps coding agents create, audit, and safely update a repository's `AGENTS.md` from observable codebase facts. It applies first-principles reasoning instead of generic boilerplate.

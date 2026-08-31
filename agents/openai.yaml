@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent MD 初始化器"
+  short_description: "从仓库事实生成可验证的 AGENTS.md 指南"
+  default_prompt: "使用 $agent-md-initializer 为当前代码仓库初始化或审计 AGENTS.md。"
+policy:
+  allow_implicit_invocation: true
